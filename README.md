@@ -61,6 +61,16 @@ Mobile · OTT · Smart TV · Flutter · React Native · 15+ years
 
 ---
 
+## Developer tools
+
+Free tools for Smart TV and streaming work on **[faisalwahab.com/tools](https://www.faisalwahab.com/tools/)**, with sources from each platform's official docs:
+
+- [TV remote key code explorer](https://www.faisalwahab.com/tools/smart-tv/remote-key-codes/): what each remote button sends on Tizen, webOS, Android TV, Fire TV, tvOS and Roku
+- [Smart TV platform comparison](https://www.faisalwahab.com/tools/smart-tv/platform-comparison/): six TV platforms side by side
+- [Video playback test](https://www.faisalwahab.com/tools/ott/playback-test/): HLS and DASH clips to see what a browser, including a TV's, can play
+
+---
+
 ## Experience (summary)
 
 | Role | Organization | Period |
