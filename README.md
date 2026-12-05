@@ -2,8 +2,8 @@
 
 # Hi, I'm Faisal Wahab
 
-**Senior Software Engineer · Engineering Lead**  
-Mobile · OTT · Smart TV · Flutter · React Native · 15+ years
+**Senior Software Engineer & Tech Lead, Mobile and Smart TV**  
+React Native · Flutter · Android TV · tvOS · Tizen · webOS · VIDAA · OTT streaming · 16+ years
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-faisal--wahab-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faisal-wahab/)
 [![Website](https://img.shields.io/badge/Website-faisalwahab.com-111111?style=for-the-badge)](https://www.faisalwahab.com)
@@ -20,12 +20,12 @@ Mobile · OTT · Smart TV · Flutter · React Native · 15+ years
 
 ## About me
 
-- I'm currently working on **Asharq الشرق** (mobile + Smart TV) and **[Downivo](https://github.com/faisal-wahab-coder/downivo)**
-- I'm looking to collaborate on **Flutter, React Native, and OTT / Smart TV**
+- I lead mobile and Smart TV engineering at **Asharq الشرق**: the Asharq NOW TV apps on Android TV, Apple TV (tvOS), Samsung Tizen, LG webOS and Hisense VIDAA, and the Asharq NOW and Asharq Business Flutter apps
+- I maintain **[Downivo](https://github.com/faisal-wahab-coder/downivo)**, an open-source Flutter download manager
 - I'm looking for help with **Downivo** — tests, docs, and contributions
-- I'm currently learning **open-source maintainership** and **Flutter + TurboRepo** at scale
+- I'm currently learning **open-source maintainership** with Downivo
 - Ask me about **Flutter, React Native, Android, iOS, UAE PASS, and TV platforms**
-- Fun fact: I ship apps for **phones and living-room TVs** (LG, Samsung, Android TV, Apple TV)
+- Fun fact: I ship apps for **phones and living-room TVs** (Samsung, LG, Hisense, Android TV, Apple TV)
 
 ---
 
@@ -48,16 +48,15 @@ Mobile · OTT · Smart TV · Flutter · React Native · 15+ years
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 ![Android TV](https://img.shields.io/badge/Android_TV-3DDC84?style=flat-square&logo=androidtv&logoColor=white)
-![TurboRepo](https://img.shields.io/badge/TurboRepo-EF4444?style=flat-square&logo=turborepo&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Turborepo](https://img.shields.io/badge/Turborepo-EF4444?style=flat-square&logo=turborepo&logoColor=white)
+![pnpm](https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white)
 
 ---
 
 ## Featured open source
 
-**[Downivo](https://github.com/faisal-wahab-coder/downivo)** — Flutter download manager for Android and the web. Queue, pause/resume, file library, in-app browser.
+**[Downivo](https://github.com/faisal-wahab-coder/downivo)** — open-source Flutter download manager for Android and the web: queue, resume, scheduling and a file library.
 
 ---
 
@@ -75,13 +74,14 @@ Free tools for Smart TV and streaming work on **[faisalwahab.com/tools](https://
 
 | Role | Organization | Period |
 | ---- | ------------ | ------ |
-| Senior Software Engineer / Engineering Lead | Asharq الشرق | Feb 2025 – present |
-| Senior Software Engineer / UAE PASS Lead | Government of Sharjah — Sharjah Digital Department | Feb 2019 – Feb 2025 |
-| Senior Software Engineer (Mobile) | toodl | 2018 – 2019 |
-| Senior Software Engineer (Mobile) | Icflix | 2015 – 2018 |
-
-Earlier: Vodworks, Archimedes Services Limited (Android).
+| Senior Software Engineer, Mobile & Smart TV | Asharq الشرق | Feb 2025 – present |
+| Senior Software Engineer, Mobile & Digital Identity | Sharjah Digital Department | Feb 2019 – Feb 2025 |
+| Independent Mobile Consultant | Freelance | Jan 2019 – May 2022 |
+| Senior Software Engineer, Mobile | Toodl (DubLi Group) | Apr 2018 – Feb 2019 |
+| Senior Software Engineer, Android & Connected TV | ICFLIX | Apr 2015 – Apr 2018 |
+| Senior Android Developer & Team Lead | Vodworks | Mar 2013 – Apr 2015 |
+| Android Developer | Archimedes Services | Jan 2012 – Mar 2013 |
 
 ---
 
-Based in **Riyadh, Saudi Arabia**. Open to collaboration on mobile and TV products.
+Based in **Riyadh, Saudi Arabia**. Always happy to connect with engineers and product teams working on mobile, Smart TV and OTT streaming.
